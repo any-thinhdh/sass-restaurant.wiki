@@ -81,7 +81,7 @@ Header:
 
 ```ruby
 Request: /v1/users/auth/sign_out
-Method: POST
+Method: DELETE
 Header: 
 
 Content-Type: application/json
