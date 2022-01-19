@@ -37,7 +37,7 @@ Response:
 	"errors": "",
 	"code": 201
 }
-Header: X-Medical-Tenant-Id: "thinhdo"
+Header: X-Restaurant-Tenant-Id: "thinhdo"
 ```
 
 ###  Login
