@@ -70,8 +70,8 @@ Response:
 ###  Update Customer
 
 ```ruby
-Request: /v1/customers
-Method: POST
+Request: /v1/customers/:id
+Method: PUT
 Params: 
 {
   "customer": {
@@ -92,6 +92,54 @@ Params:
     "remarks": "remarks", 
     "company_name": "company_name"
   }
+}
+
+```
+
+```ruby
+Response:
+{
+  "data": {
+    "id": 5,
+    "type": "customer",
+    "attributes": {
+      "id": 5,
+      "name": "quang12",
+      "phone": "123456789",
+      "numberOfVisits": 0,
+      "lastVisitedDate": "2020-01-01T00:00:00.000Z",
+      "customerType": "individual",
+      "createdAt": "2022-02-10T04:08:44.708Z",
+      "updatedAt": "2022-02-10T04:08:44.708Z",
+      "discardedAt": null,
+      "nameKana": "name_kana",
+      "postcode": "000000",
+      "prefecture": "prefecture",
+      "municipality": "municipality",
+      "address": "address",
+      "buildingAddress": "building_address",
+      "dateOfBirth": "2020-01-01",
+      "isMale": true,
+      "email": "email@vn.com",
+      "remarks": "remarks",
+      "companyName": "company_name"
+    }
+  },
+  "success": true,
+  "message": null,
+  "errors": null,
+  "code": 200
+}
+```
+
+###  Show Customer
+
+```ruby
+Request: /v1/customers/:id
+Method: GET
+Params: 
+{
+
 }
 
 ```
