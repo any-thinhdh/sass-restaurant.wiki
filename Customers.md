@@ -2,7 +2,7 @@
 
 ### Endpoint Example
 
-###  Create Tenant
+###  Create Customer
 
 ```ruby
 Request: /v1/accounts
