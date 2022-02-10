@@ -22,7 +22,7 @@ Params:
     "address": "address", 
     "building_address": "building_address", 
     "date_of_birth": "2020/1/1", 
-    "is_male": true, 
+    "gender": "male", 
     "email": "email@vn.com", 
     "remarks": "remarks", 
     "company_name": "company_name"
@@ -54,7 +54,7 @@ Response:
       "address": "address",
       "buildingAddress": "building_address",
       "dateOfBirth": "2020-01-01",
-      "isMale": true,
+      "gender": "male",
       "email": "email@vn.com",
       "remarks": "remarks",
       "companyName": "company_name"
@@ -87,7 +87,7 @@ Params:
     "address": "address", 
     "building_address": "building_address", 
     "date_of_birth": "2020/1/1", 
-    "is_male": true, 
+    "gender": "male", 
     "email": "email@vn.com", 
     "remarks": "remarks", 
     "company_name": "company_name"
@@ -119,7 +119,7 @@ Response:
       "address": "address",
       "buildingAddress": "building_address",
       "dateOfBirth": "2020-01-01",
-      "isMale": true,
+      "gender": "male",
       "email": "email@vn.com",
       "remarks": "remarks",
       "companyName": "company_name"
@@ -163,7 +163,7 @@ Response:
       "address": "address",
       "buildingAddress": "building_address",
       "dateOfBirth": "2020-01-01",
-      "isMale": true,
+      "gender": "male",
       "email": "email@vn.com",
       "remarks": "remarks",
       "companyName": "company_name"
