@@ -137,10 +137,6 @@ Response:
 ```ruby
 Request: /v1/customers/:id
 Method: GET
-Params: 
-{
-
-}
 
 ```
 
