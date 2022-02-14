@@ -7,7 +7,13 @@
 ```ruby
 Request: /v1/customers
 Method: POST
-Params: 
+Header: 
+ X-Restaurant-Tenant-Id: thinhdo1
+ access-token: HqSKk-Kuc0naEk1Qlbqn_Q
+ client: VV0EC-_xmDwur54rDXpQGA
+ uid: thinhdh.uit2@gmail.com
+ Content-Type: application/json
+Body params: 
 {
   "customer": {
     "name": "quang12", 
@@ -72,7 +78,13 @@ Response:
 ```ruby
 Request: /v1/customers/:id
 Method: PUT
-Params: 
+Header: 
+ X-Restaurant-Tenant-Id: thinhdo1
+ access-token: HqSKk-Kuc0naEk1Qlbqn_Q
+ client: VV0EC-_xmDwur54rDXpQGA
+ uid: thinhdh.uit2@gmail.com
+ Content-Type: application/json
+Body params: 
 {
   "customer": {
     "name": "quang12", 
@@ -137,7 +149,12 @@ Response:
 ```ruby
 Request: /v1/customers/:id
 Method: GET
-
+Header: 
+ X-Restaurant-Tenant-Id: thinhdo1
+ access-token: HqSKk-Kuc0naEk1Qlbqn_Q
+ client: VV0EC-_xmDwur54rDXpQGA
+ uid: thinhdh.uit2@gmail.com
+ Content-Type: application/json
 ```
 
 ```ruby
