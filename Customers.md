@@ -2,6 +2,95 @@
 
 ### Endpoint Example
 
+###  List Customers
+
+```ruby
+Request: /v1/customers
+Method: GET
+Header: 
+ X-Restaurant-Tenant-Id: thinhdo1
+ access-token: HqSKk-Kuc0naEk1Qlbqn_Q
+ client: VV0EC-_xmDwur54rDXpQGA
+ uid: thinhdh.uit2@gmail.com
+ Content-Type: application/json
+Params: 
+{
+  "page": 1,
+  "limit: 2
+}
+```
+
+```ruby
+Response:
+{
+  "data": {
+    "customers": [
+      {
+        "id": 14,
+        "type": "customer",
+        "attributes": {
+          "id": 14,
+          "name": "quang12",
+          "phone": "123456789",
+          "numberOfVisits": 0,
+          "lastVisitedDate": "2020-01-01T00:00:00.000Z",
+          "customerType": "individual",
+          "createdAt": "2022-02-14T07:31:43.025Z",
+          "updatedAt": "2022-02-14T07:31:43.025Z",
+          "discardedAt": null,
+          "nameKana": "カーングsan",
+          "postcode": "000000",
+          "prefecture": "prefecture",
+          "municipality": "municipality",
+          "address": "address",
+          "buildingAddress": "building_address",
+          "dateOfBirth": "2020-01-01",
+          "gender": "male",
+          "email": "quang@mail.c",
+          "remarks": "remarks",
+          "companyName": "company_name"
+        }
+      },
+      {
+        "id": 13,
+        "type": "customer",
+        "attributes": {
+          "id": 13,
+          "name": "quang12",
+          "phone": "123456789",
+          "numberOfVisits": 0,
+          "lastVisitedDate": "2020-01-01T00:00:00.000Z",
+          "customerType": "individual",
+          "createdAt": "2022-02-14T07:31:28.269Z",
+          "updatedAt": "2022-02-14T07:31:28.269Z",
+          "discardedAt": null,
+          "nameKana": "カーングsan",
+          "postcode": "000000",
+          "prefecture": "prefecture",
+          "municipality": "municipality",
+          "address": "address",
+          "buildingAddress": "building_address",
+          "dateOfBirth": "2020-01-01",
+          "gender": "male",
+          "email": "quang@mail.c",
+          "remarks": "remarks",
+          "companyName": "company_name"
+        }
+      }
+    ],
+    "paging": {
+      "total": 14,
+      "page": 1,
+      "limit": 2
+    }
+  },
+  "success": true,
+  "message": null,
+  "errors": null,
+  "code": 200
+}
+```
+
 ###  Create Customer
 
 ```ruby
