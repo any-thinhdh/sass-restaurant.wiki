@@ -6,6 +6,7 @@
 * [Logout](https://github.com/any-thinhdh/sass-restaurant/wiki/Tenants#logout)
 
 ### Customer API:
+* [List Customers](https://github.com/any-thinhdh/sass-restaurant/wiki/Customers#list-customers)
 * [Create Customer](https://github.com/any-thinhdh/sass-restaurant/wiki/Customers#create-customer)
 * [Update Customer](https://github.com/any-thinhdh/sass-restaurant/wiki/Customers#update-customer)
 * [Show Customer](https://github.com/any-thinhdh/sass-restaurant/wiki/Customers#show-customer)
