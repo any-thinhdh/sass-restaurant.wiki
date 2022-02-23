@@ -281,3 +281,26 @@ Response:
   "code": 200
 }
 ```
+
+###  Delete Customer
+
+```ruby
+Request: /v1/customers/:id
+Method: DELETE
+Header: 
+ X-Restaurant-Tenant-Id: thinhdo1
+ access-token: HqSKk-Kuc0naEk1Qlbqn_Q
+ client: VV0EC-_xmDwur54rDXpQGA
+ uid: thinhdh.uit2@gmail.com
+ Content-Type: application/json
+```
+
+```ruby
+{
+  "data": {},
+  "success": true,
+  "message": "success",
+  "errors": null,
+  "code": 200
+}
+```
