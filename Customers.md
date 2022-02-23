@@ -295,8 +295,8 @@ Header:
  Content-Type: application/json
 ```
 
-Response:
 ```ruby
+Response:
 {
   "data": {},
   "success": true,
