@@ -9,5 +9,5 @@
 ## Database Design:
 https://dbdiagram.io/d/621dbd4054f9ad109a380e95
 
-[sass-restaurant.pdf](https://github.com/any-thinhdh/sass-restaurant/files/8159959/sass-restaurant.pdf)
+[sass_restaurant_database_design.pdf](https://github.com/any-thinhdh/sass-restaurant/files/8159974/sass_restaurant_database_design.pdf)
 
