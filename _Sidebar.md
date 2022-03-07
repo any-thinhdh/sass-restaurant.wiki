@@ -11,3 +11,9 @@
 * [Update Customer](https://github.com/any-thinhdh/sass-restaurant/wiki/Customers#update-customer)
 * [Show Customer](https://github.com/any-thinhdh/sass-restaurant/wiki/Customers#show-customer)
 * [Delete Customer](https://github.com/any-thinhdh/sass-restaurant/wiki/Customers#delete-customer)
+
+### Prefectures API:
+* [List Prefectures](https://github.com/any-thinhdh/sass-restaurant/wiki/Prefectures#list-prefectures)
+
+### Zipcode API:
+* [Detail Zipcode](https://github.com/any-thinhdh/sass-restaurant/wiki/Zipcode#zipcode-detail)
