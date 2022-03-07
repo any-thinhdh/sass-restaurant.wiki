@@ -15,6 +15,10 @@ Header:
  Content-Type: application/json
 Params: 
 {
+  "name": "quang",
+  "phone": "123",
+  "customerType": "individual",
+  "customerNumber": "1",
   "page": 1,
   "limit: 2
 }
