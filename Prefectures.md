@@ -2,7 +2,7 @@
 
 ### Endpoint Example
 
-###  List Customers
+###  List Prefectures
 
 ```ruby
 Request: /v1/prefectures
