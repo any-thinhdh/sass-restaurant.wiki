@@ -17,3 +17,10 @@
 
 ### Zipcode API:
 * [Detail Zipcode](https://github.com/any-thinhdh/sass-restaurant/wiki/Zipcode#zipcode-detail)
+
+### Floor API:
+* [List Floors](https://github.com/any-thinhdh/sass-restaurant/wiki/Floors#list-floors)
+* [Create Floor](https://github.com/any-thinhdh/sass-restaurant/wiki/Floors#create-floor)
+* [Update Floor](https://github.com/any-thinhdh/sass-restaurant/wiki/Floors#update-floor)
+* [Show Floor](https://github.com/any-thinhdh/sass-restaurant/wiki/Floors#show-floor)
+* [Delete Floor](https://github.com/any-thinhdh/sass-restaurant/wiki/Floors#delete-floor)
