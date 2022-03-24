@@ -58,7 +58,7 @@ Body params:
       {
         "name": "Table #1",
         "customerCapacity": 100,
-        "properties": {},
+        "properties": "{\"foo\":\"bar\"}",
         "state": "available"
       }
     ]
@@ -87,7 +87,7 @@ Response:
           "id": 3,
           "name": "Table #1",
           "customerCapacity": 100,
-          "properties": null,
+          "properties": "{\"foo\":\"bar\"}",
           "state": "available",
           "floorId": 2,
           "createdAt": "2022-03-21T06:22:42.906Z",
@@ -124,7 +124,7 @@ Body params:
         "id": 1,
         "name": "Table #1",
         "customerCapacity": 100,
-        "properties": {},
+        "properties": "{\"foo\":\"bar\"}",
         "state": "available",
         "_destroy": false
       }
@@ -154,7 +154,7 @@ Response:
           "id": 1,
           "name": "Table #1",
           "customerCapacity": null,
-          "properties": null,
+          "properties": "{\"foo\":\"bar\"}",
           "state": null,
           "floorId": 1,
           "createdAt": "2022-03-21T04:56:39.339Z",
@@ -217,7 +217,7 @@ Response:
           "id": 1,
           "name": "Table #1",
           "customerCapacity": null,
-          "properties": null,
+          "properties": "{\"foo\":\"bar\"}",
           "state": null,
           "floorId": 1,
           "createdAt": "2022-03-21T04:56:39.339Z",
@@ -231,7 +231,7 @@ Response:
           "id": 2,
           "name": "Table #1",
           "customerCapacity": 100,
-          "properties": null,
+          "properties": "{\"foo\":\"bar\"}",
           "state": null,
           "floorId": 1,
           "createdAt": "2022-03-21T04:57:32.252Z",
